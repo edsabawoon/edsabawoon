@@ -1,6 +1,6 @@
 # Hi, I'm Edrees Ahmad Sabawoon 👋
 
-**Founder & CEO of IRIS Technologies and SafarLink · VP of Fawad Sabawoon Beverages (FSB)**
+**Founder & CEO of IRIS Technologies · VP of Fawad Sabawoon Beverages (FSB)**
 Computer Science student at Kardan University · Python & Java developer · Kabul, Afghanistan
 
 I build real software for real businesses in Afghanistan. I'm interested in AI/ML, self-learning systems and automation.
@@ -11,17 +11,6 @@ I build real software for real businesses in Afghanistan. I'm interested in AI/M
 ---
 
 ## 🚀 What I'm working on
-
-### 🌍 SafarLink Afghanistan — *in development*
-A digital tourism platform for Afghanistan, made mainly for foreign tourists (Afghans can use it too).
-
-- Destinations, hotels and guesthouses, travel agencies, local guides and transport
-- Verified tour companies (checked by license number and a signed agreement)
-- Official travel advisories always kept clearly visible
-- Pashto, Dari and English
-- Dashboards for businesses
-
-*Screenshots coming soon.*
 
 ### 🏪 FSMS — Fawad Store Management System
 A desktop retail management app, built for a real store and used there.
@@ -42,7 +31,7 @@ A bottled drinking water company in Khost, Afghanistan. We make, package, distri
 I'm planning a full management system for FSB's manufacturing and distribution.
 
 ### 🏢 IRIS Technologies
-My technology company. It is the home of SafarLink and my other software projects.
+My technology company. It is the home of my software projects.
 
 ---
 
